@@ -7,7 +7,7 @@ holding one `SKILL.md`.
 | --- | --- |
 | [project-manager](skills/project-manager/SKILL.md) | Running a long project as its manager: coordinating several agents or people instead of doing the work yourself. |
 | [debugging](skills/debugging/SKILL.md) | Diagnosing bugs, failing tests, stalls and hangs from evidence, tracing to the root cause, and verifying the fix. |
-| [debugging-delegation](skills/debugging-delegation/SKILL.md) | Deciding when to hand debugging to a sub-agent, what to give it, and how to judge what comes back. Used alongside `debugging`. |
+| [debugging-delegation](skills/debugging-delegation/SKILL.md) | Both sides of a debugging handoff. For the parent: when to hand debugging to a sub-agent, what to give it, and how to judge what comes back. For the sub-agent: how to work the bug and which outcome to report. Give it to both, alongside `debugging`. |
 | [modularization](skills/modularization/SKILL.md) | Designing, reviewing and refactoring architecture, module boundaries, ownership and API contracts. |
 
 ## Installing
