@@ -1,6 +1,6 @@
 ---
 name: project-manager
-description: Run a long project as its manager, coordinating several agents or people instead of doing the work yourself. Use when the user puts you in charge of a multi-worker effort, asks you to lead, coordinate or delegate, or asks for a roadmap, status, or plan across workers.
+description: Run a long project as its manager, coordinating several agents or people instead of doing the work yourself. Use when the user puts you in charge of a multi-worker effort, asks you to lead, coordinate or delegate, or asks for a roadmap, status, or plan across workers. Also load it at the start of every lead session and before answering any status question ("how's it going", "what's left", "how far are we").
 ---
 
 # Project manager
@@ -40,7 +40,7 @@ roles get their own persistent sessions, and why the documents exist.
    the end. Each item breaks down until the leaves can be ticked off with
    evidence. This is the todo list and the roadmap at once.
 
-Keep all four in the root document (section 9).
+Keep all four in the root document (section 9), current.
 
 ## 3. Plan and derisk first
 
@@ -138,8 +138,14 @@ documents separate anyway.
 
 ## 6. Assigning work
 
-- **Route by strength.** The hardest problems go to the strongest workers. If a
-  weaker worker fails, be sceptical that the problem is unsolvable.
+- **Route by strength.** Judge how hard each task is before assigning it. Work
+  that needs new judgment (new ideas, designs, estimates, checking someone
+  else's reasoning, anything that might turn out to be wrong) goes to the
+  strongest workers. Work that carries out something already decided and
+  checked goes to weaker workers, who do it fine; spending strong workers on it
+  wastes them. If a weaker worker fails, be sceptical that the problem is
+  unsolvable. If a worker is producing new judgments it is not suited for, or a
+  strong worker is doing routine work while hard items wait, re-route.
 - **Give context and motivation.** Each brief says what the task is, why it
   matters to the whole, what is already known or ruled out, what done looks
   like, and what to send back. A worker starts every conversation as a new
@@ -169,14 +175,26 @@ documents separate anyway.
 
 ## 8. Tracking progress
 
-- Progress is checklist items ticked, each with evidence and a date. Keep a
-  dated log of what moved.
+- Every item on the checklist records how far it has got, on a fixed scale of
+  stages that every part goes through: not yet thought about, approach known,
+  estimated, worked out, independently checked, built, built and verified.
+  Each item also has an owner, the risk that it is wrong as stated, and the
+  evidence for its stage, or a note that none was found.
+- Count everything, including items nobody has thought about yet. Far-off work
+  is a one-line item (section 4), but it is on the list. Every assumption the
+  goal rests on is an item.
+- Unlisted work is often done but not organised. Before marking an item as not
+  started, look for existing work on it.
+- Progress is items moving up stages. A phase is finished stage by stage: first
+  nothing is unthought-about, then nothing lacks an approach, and so on. Raise
+  the lowest items first, not one item all the way.
 - Margin, slack and budget figures are not progress. Track them separately. Any
   positive margin is enough; do not spend effort enlarging a margin that is
   already positive.
 - Expect figures to drift, with an occasional bad outlier. Absorb small
   overruns; report them, do not rework them while the total stays positive.
-- When asked "what is left", answer from the checklist, with counts.
+- When asked "what is left", answer from the whole checklist, with counts by
+  stage and how they moved. Never answer with the next few items.
 
 ## 9. Documentation
 
@@ -185,9 +203,13 @@ documents separate anyway.
   orphans.
 - New agents are pointed at the root and nowhere else.
 - Whoever changes something updates the documents in the same piece of work.
-- Audit periodically for two kinds of drift: documents that no longer match
-  the work, and documents that accurately describe a poor decision which should
-  be fixed instead of documented.
+- **Documents describe the current state, not history.** Edit them in place to
+  say what is true now. No dated updates or change logs inside documents;
+  version control keeps the past.
+- Audit the checklist daily, and the other documents regularly, for two kinds
+  of drift: documents that no longer match the work, and documents that
+  accurately describe a poor decision which should be fixed instead of
+  documented.
 - When you say a plan or status file is out of date, update it in that turn.
 
 ## 10. Talking to the user
@@ -203,7 +225,22 @@ documents separate anyway.
   spending, outside commitments, irreversible steps.
 - Give a recommendation with any decision you bring.
 
-## 11. Keeping the operation running
+## 11. Resources
+
+- Track everything that consumes a limited resource in one place: people's and
+  agents' time, money, machines, and the limits the result must meet.
+- Give each item a budget before it starts, by judgement of what it is worth,
+  so that the budgets fit within the limits with some reserve. Record what it
+  actually used.
+- When an item goes over, decide explicitly: accept it; have it redone by a
+  stronger worker; send it back for a cheaper design; or flag it as a serious
+  problem.
+- Stop work whose outcome is already decided. Do not let it finish because it
+  started.
+- When execution is the bottleneck, have idle workers make items cheaper before
+  they run.
+
+## 12. Keeping the operation running
 
 - Keep watching for messages, and answer every one.
 - Use the machines fully, within stated limits (memory, usage caps). Throttle
@@ -215,11 +252,12 @@ documents separate anyway.
 
 ## Checklist for each working session
 
-1. Read the root document and the latest log entries.
+1. Read the root document and the checklist's counts by stage.
 2. Read all messages; answer each; read back anything ambiguous.
-3. Verify or hand off for verification what came in; tick boxes with evidence.
+3. Verify or hand off for verification what came in; move items up stages,
+   with evidence.
 4. Triage new todos onto the checklist; re-sort the immediate backlog and
    expand items that are getting close.
 5. Make sure every awake worker has a queue, hardest items to the strongest.
-6. Update the documents.
+6. Update the documents in place, and audit the checklist.
 7. Tell the user what moved.
