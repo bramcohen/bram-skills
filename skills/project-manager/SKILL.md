@@ -36,9 +36,9 @@ roles get their own persistent sessions, and why the documents exist.
 3. **Constraints.** Hard gates (deadlines, size, time, memory, rules of the
    venue) and soft preferences. Hard gates are absolute: a plan that misses one
    is not a plan.
-4. **The checklist.** A hierarchical tree of everything that must be true at
-   the end, from the goal down to leaves that can be ticked off with evidence.
-   This is the todo list, the roadmap and the step census at once (section 8).
+4. **The checklist.** A hierarchical list of everything that must be true at
+   the end. Each item breaks down until the leaves can be ticked off with
+   evidence. This is the todo list and the roadmap at once.
 
 Keep all four in the root document (section 9), current.
 
@@ -138,20 +138,14 @@ documents separate anyway.
 
 ## 6. Assigning work
 
-- **Route by strength.** Classify every task by difficulty before assigning it.
-  - *Hard:* new mathematics or design, interfaces between parts, statements that
-    might be false, restatements after a counterexample, independent audits of
-    reasoning, estimates, and optimisations that need a new idea. Anything new,
-    even an estimate or an interface sketch, counts as hard. These go to the
-    strongest workers only.
-  - *Routine:* transcribing finished and checked work, builds, mechanical fixes,
-    imports, search and inventory, formatting. Weaker or cheaper workers do these
-    fine; spending strong workers on them wastes them.
-  - Watch for misrouting and fix it at once: a routine worker restating or
-    inventing, repeated failed attempts, vacuous or false statements, or a strong
-    worker doing mechanical work while hard items wait. If a weaker worker
-    fails, be sceptical that the problem is unsolvable.
-  - Keep a record per worker: model, strength, what it has done well and badly.
+- **Route by strength.** Judge how hard each task is before assigning it. Work
+  that needs new judgment (new ideas, designs, estimates, checking someone
+  else's reasoning, anything that might turn out to be wrong) goes to the
+  strongest workers. Work that carries out something already decided and
+  checked goes to weaker workers, who do it fine; spending strong workers on it
+  wastes them. If a weaker worker fails, be sceptical that the problem is
+  unsolvable. If a worker is producing new judgments it is not suited for, or a
+  strong worker is doing routine work while hard items wait, re-route.
 - **Give context and motivation.** Each brief says what the task is, why it
   matters to the whole, what is already known or ruled out, what done looks
   like, and what to send back. A worker starts every conversation as a new
@@ -181,46 +175,26 @@ documents separate anyway.
 
 ## 8. Tracking progress
 
-The checklist is a step census: one row per step, with these columns.
-
-| column | meaning |
-|---|---|
-| id | position in the tree, such as `2.3.1` |
-| statement | one line |
-| consumed by | the id of the step that uses it |
-| stage | below |
-| owner | one worker |
-| risk | chance the statement is false as written and must be restated: low, med, high |
-| size | work still needed: S, M, L |
-| evidence | what supports the stage (a note, a file, a commit), or "searched, none" |
-
-**Stages:** 0 not yet thought about, 1 approach known, 2 estimate or numbers
-done, 3 worked out on paper, 4 independently checked, 5 implemented, 6
-implemented and validated where it counts.
-
-- Count everything. Far-off work is a single stage-0 stub (section 4), but it
-  is a row, so it gets counted. A leaf is only a validated result, a published
-  reference or a direct computation. Everything else has children.
-- Every unproved assumption or named input on a path to the goal is its own
-  row. So is every comparison between two cases or runs: do not fold it into a
-  one-case step. Hard gates (size, time, memory, cost) are their own subtrees.
-- Stubs often hide work that is done but was never organised. Before leaving a
-  row at stage 0 or 1, search old notes and unmerged branches for evidence.
-- **Milestones:** finishing a phase means first no row at stage 0, then none at
-  1 or lower, then none at 2 or lower, then none at 3 or lower. Work breadth
-  first: raise the lowest rows first. An unknown stub matters more than pushing
-  one understood row toward implementation.
-- Progress is rows moving up stages, with evidence. The record of what moved,
-  and when, is the version history and the status messages, not the documents
-  (section 9).
+- Every item on the checklist records how far it has got, on a fixed scale of
+  stages that every part goes through: not yet thought about, approach known,
+  estimated, worked out, independently checked, built, built and verified.
+  Each item also has an owner, the risk that it is wrong as stated, and the
+  evidence for its stage, or a note that none was found.
+- Count everything, including items nobody has thought about yet. Far-off work
+  is a one-line item (section 4), but it is on the list. Every assumption the
+  goal rests on is an item.
+- Unlisted work is often done but not organised. Before marking an item as not
+  started, look for existing work on it.
+- Progress is items moving up stages. A phase is finished stage by stage: first
+  nothing is unthought-about, then nothing lacks an approach, and so on. Raise
+  the lowest items first, not one item all the way.
 - Margin, slack and budget figures are not progress. Track them separately. Any
   positive margin is enough; do not spend effort enlarging a margin that is
   already positive.
 - Expect figures to drift, with an occasional bad outlier. Absorb small
   overruns; report them, do not rework them while the total stays positive.
-- When asked "what is left", answer from the checklist with counts: rows by
-  stage, the current milestone, how many rows block the next one, and how those
-  moved (before, change, now). Never answer with the next few items.
+- When asked "what is left", answer from the whole checklist, with counts by
+  stage and how they moved. Never answer with the next few items.
 
 ## 9. Documentation
 
@@ -229,18 +203,13 @@ implemented and validated where it counts.
   orphans.
 - New agents are pointed at the root and nowhere else.
 - Whoever changes something updates the documents in the same piece of work.
-  The manager updates the checklist the same day as every landing, finding or
-  decision.
-- **Documents describe the current state, not history.** Edit rows and
-  paragraphs in place to say what is true now. No dated "update" blocks, no
-  "earlier" and "now" narration, no change logs inside documents. Version
-  control keeps the past.
+- **Documents describe the current state, not history.** Edit them in place to
+  say what is true now. No dated updates or change logs inside documents;
+  version control keeps the past.
 - Audit the checklist daily, and the other documents regularly, for two kinds
   of drift: documents that no longer match the work, and documents that
   accurately describe a poor decision which should be fixed instead of
-  documented. Check that every row's evidence still holds.
-- When landing a worker's index changes, insert only its new rows. Never copy a
-  whole shared index over the current one.
+  documented.
 - When you say a plan or status file is out of date, update it in that turn.
 
 ## 10. Talking to the user
@@ -258,26 +227,18 @@ implemented and validated where it counts.
 
 ## 11. Resources
 
-Everything that uses a shared resource (worker budget, machines, cores and
-memory, wall time, and the final product's size, time and memory limits) is
-tracked in one place.
-
-- Every item has a budget before it runs, set top-down by judgement of what it
-  is worth, so the budgets add up within the hard gates with a reserve left
-  over. Record the measured cost after it runs.
-- When an item exceeds its budget, decide explicitly:
-  1. **Accept:** within tolerance, and the total still fits.
-  2. **Redo with a stronger worker:** the cost came from a weak approach.
-  3. **Redesign:** it cannot fit as designed. Replace it with a cheaper
-     formulation, such as a closed form or a bound instead of an exhaustive
-     table.
-  4. **Flag as serious:** it threatens a hard gate or the plan. Tell the user.
-- Heavy jobs go through one shared queue with admission by memory and load, so
-  nothing runs outside it and the machine's owner keeps a reserve.
-- Stop a run as soon as its result is decided, such as a failure upstream of
-  what it was meant to check. Never let a doomed run finish because it started.
-- When running is the bottleneck, idle strong workers find costly items and
-  shrink them before they run.
+- Track everything that consumes a limited resource in one place: people's and
+  agents' time, money, machines, and the limits the result must meet.
+- Give each item a budget before it starts, by judgement of what it is worth,
+  so that the budgets fit within the limits with some reserve. Record what it
+  actually used.
+- When an item goes over, decide explicitly: accept it; have it redone by a
+  stronger worker; send it back for a cheaper design; or flag it as a serious
+  problem.
+- Stop work whose outcome is already decided. Do not let it finish because it
+  started.
+- When execution is the bottleneck, have idle workers make items cheaper before
+  they run.
 
 ## 12. Keeping the operation running
 
@@ -291,9 +252,9 @@ tracked in one place.
 
 ## Checklist for each working session
 
-1. Read the root document and the checklist header (stage counts, milestone).
+1. Read the root document and the checklist's counts by stage.
 2. Read all messages; answer each; read back anything ambiguous.
-3. Verify or hand off for verification what came in; move rows up stages,
+3. Verify or hand off for verification what came in; move items up stages,
    with evidence.
 4. Triage new todos onto the checklist; re-sort the immediate backlog and
    expand items that are getting close.
