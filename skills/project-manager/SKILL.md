@@ -138,13 +138,14 @@ documents separate anyway.
 
 ## 6. Assigning work
 
-- **Route by strength.** Judge how hard each task is before assigning it. Work
-  that needs new judgment (new ideas, designs, estimates, checking someone
-  else's reasoning, anything that might turn out to be wrong) goes to the
-  strongest workers. Work that carries out something already decided and
-  checked goes to weaker workers, who do it fine; spending strong workers on it
-  wastes them. If a weaker worker fails, be sceptical that the problem is
-  unsolvable. If a worker is producing new judgments it is not suited for, or a
+- **Route by strength.** Judge how hard each task is before assigning it, and
+  write down where you expect it to land. Give it to the weakest worker likely
+  to handle it, and move it to a stronger one only if that worker really
+  struggles. Weaker workers handle more than expected: checking written work
+  and often writing it. Keep the strongest workers on what weaker ones have
+  failed at, and on genuinely new ideas and designs. Spending strong workers on
+  routine work wastes them. If a weaker worker fails, be sceptical that the
+  problem is unsolvable. If a worker is producing new judgments it is not suited for, or a
   strong worker is doing routine work while hard items wait, re-route.
 - **Give context and motivation.** Each brief says what the task is, why it
   matters to the whole, what is already known or ruled out, what done looks
