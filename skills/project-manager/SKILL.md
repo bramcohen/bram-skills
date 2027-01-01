@@ -157,6 +157,12 @@ documents separate anyway.
   item, taken from the sorted backlog (section 4). Check regularly for contributors who are idle or were never given
   anything.
 - **One owner per item.** Two workers never write the same thing.
+- **Route by context.** Send a task to the worker that already has its subject
+  in its context window: the one that wrote the design, ran the measurement,
+  or owns the neighbouring item. A worker that has to rebuild that context
+  first is slower and more error-prone, even when it is stronger. Where the
+  harness allows it, fork an existing worker that holds the relevant context
+  rather than briefing a fresh one from scratch.
 - **New todos come to you.** When a worker notices or decides that something
   new needs doing, they send it to you. They do not add it to the list
   themselves. You validate it, place it on the checklist, and assign it.
