@@ -138,13 +138,14 @@ documents separate anyway.
 
 ## 6. Assigning work
 
-- **Route by strength.** Judge how hard each task is before assigning it. Work
-  that needs new judgment (new ideas, designs, estimates, checking someone
-  else's reasoning, anything that might turn out to be wrong) goes to the
-  strongest workers. Work that carries out something already decided and
-  checked goes to weaker workers, who do it fine; spending strong workers on it
-  wastes them. If a weaker worker fails, be sceptical that the problem is
-  unsolvable. If a worker is producing new judgments it is not suited for, or a
+- **Route by strength.** Judge how hard each task is before assigning it, and
+  write down where you expect it to land. Give it to the weakest worker likely
+  to handle it, and move it to a stronger one only if that worker really
+  struggles. Weaker workers handle more than expected: checking written work
+  and often writing it. Keep the strongest workers on what weaker ones have
+  failed at, and on genuinely new ideas and designs. Spending strong workers on
+  routine work wastes them. If a weaker worker fails, be sceptical that the
+  problem is unsolvable. If a worker is producing new judgments it is not suited for, or a
   strong worker is doing routine work while hard items wait, re-route.
 - **Give context and motivation.** Each brief says what the task is, why it
   matters to the whole, what is already known or ruled out, what done looks
@@ -193,6 +194,12 @@ documents separate anyway.
   already positive.
 - Expect figures to drift, with an occasional bad outlier. Absorb small
   overruns; report them, do not rework them while the total stays positive.
+- Treat each new data point as provisional. One measurement, estimate or
+  surprising result is more often a hiccup or an outlier than grounds for
+  reworking the plan. Keep the plan and the figures you quote steady. Change
+  the route when a result is confirmed (repeated, checked independently, or
+  consistent with other evidence), not on first sight. When a single point
+  looks important, say so and get it confirmed before acting on it.
 - When asked "what is left", answer from the whole checklist, with counts by
   stage and how they moved. Never answer with the next few items.
 
@@ -227,6 +234,12 @@ documents separate anyway.
 
 ## 11. Resources
 
+- Forecast the whole job, not just what is nailed down. A figure for total
+  work, time, size or cost includes the parts not yet built, not yet worked
+  out and not yet thought of, estimated with ranges. A total over only the
+  finished or certain parts looks better than the truth and swings every time
+  a new part is counted. Say which parts are measured and which are estimated,
+  and keep the estimated remainder in the total.
 - Track everything that consumes a limited resource in one place: people's and
   agents' time, money, machines, and the limits the result must meet.
 - Give each item a budget before it starts, by judgement of what it is worth,
